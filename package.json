@@ -1,22 +1,26 @@
 {
-  "name": "misassignment",
-  "version": "1.0.0",
+  "name": "pharmasys",
+  "version": "2.0.0",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node scripts/migrate.js",
+    "create-admin": "node scripts/create-admin.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "PharmaSys - Khmer pharmacy management system (POS, inventory, purchasing, prescriptions, reports)",
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "body-parser": "^2.3.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mssql": "^12.5.5"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
